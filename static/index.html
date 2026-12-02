@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#fafafb">
+  <title>Кит — помощник СтройкAI</title>
+  <link rel="stylesheet" href="/static/styles.css?v=brand1">
+  <script src="/static/app.js?v=brand1" defer></script>
+</head>
+<body>
+  <div class="workspace">
+    <aside class="sidebar" aria-label="О помощнике">
+      <a class="brand" href="/" aria-label="СтройкAI — главная страница помощника">
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 28 28"><path d="M5 22V8l9-4 9 4v14M10 22V12h8v10M3 23h22M10 8h.01M18 8h.01"/></svg></span>
+        <span>Стройк<span class="brand-ai">AI</span></span>
+      </a>
+      <div class="sidebar-intro"><span class="eyebrow">ПОЛЬЗОВАТЕЛЬСКАЯ ПОДДЕРЖКА</span><h1>Помощь по системе</h1><p>Инструкции и разъяснения в одном диалоге.</p></div>
+      <div class="sidebar-section"><h2>Как это работает</h2><ol class="steps"><li><span class="step-number">1</span><div><strong>Задайте вопрос</strong><p>Укажите раздел и действие, с которым возникло затруднение.</p></div></li><li><span class="step-number">2</span><div><strong>Получите объяснение</strong><p>Помощник найдёт сведения в проверенных материалах и укажет источники.</p></div></li><li><span class="step-number">3</span><div><strong>Уточните детали</strong><p>Если сведений недостаточно, подключится сотрудник поддержки.</p></div></li></ol></div>
+      <a class="documentation-link" href="https://docs.stroykai.com/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6a3 3 0 0 1 3 3v14a4 4 0 0 0-4-2H4zm16 0h-4a3 3 0 0 0-3 3v14a4 4 0 0 1 4-2h3z"/></svg><span>Открыть документацию</span><span aria-hidden="true">↗</span></a>
+      <div class="sidebar-note"><span class="small-dot" aria-hidden="true"></span><p>История доступна при возвращении в этом же браузере.</p></div>
+    </aside>
+    <main class="main">
+      <section class="profile-panel" id="profile-panel" aria-labelledby="profile-title" hidden>
+        <form id="profile-form" class="profile-card">
+          <span class="eyebrow">КИТ · ПОМОЩНИК СТРОЙКAI</span>
+          <h2 id="profile-title">Давайте познакомимся</h2>
+          <p>Представьтесь, чтобы сотрудник поддержки понимал, кому помогает.</p>
+          <div class="profile-fields">
+            <label>Как к вам обращаться?<input id="profile-name" name="name" autocomplete="given-name" maxlength="80" required></label>
+            <label>Компания<input id="profile-company" name="company" autocomplete="organization" maxlength="160" required></label>
+            <label>Должность<input id="profile-position" name="position" autocomplete="organization-title" maxlength="100" required></label>
+          </div>
+          <p class="profile-disclosure">Данные профиля и переписка сохраняются. При передаче вопроса в поддержку сотрудник получит профиль и необходимый контекст в Telegram. Оценки ответов и время до оценки сохраняются для анализа работы помощника. Оценка добровольна. Для учебной проверки используйте вымышленные данные и не указывайте личные или конфиденциальные сведения.</p>
+          <p id="profile-error" role="alert" hidden></p>
+          <div class="profile-actions"><button type="submit">Сохранить и начать общение</button><button id="profile-cancel" type="button" hidden>Отмена</button></div>
+        </form>
+      </section>
+      <div class="profile-summary" id="profile-summary" hidden><span id="profile-label"></span><button type="button" id="profile-edit">Изменить данные</button></div>
+      <header class="topbar"><div><span class="mobile-brand">СтройкAI</span><h2>Кит — помощник СтройкAI</h2><span class="topbar-caption">Обучение и поддержка пользователей</span></div><div class="connection" id="connection"><span class="connection-dot" aria-hidden="true"></span><span id="connection-label">Подключение…</span></div></header>
+      <div class="notice" id="service-notice" role="status" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.01"/></svg><p id="service-notice-text"></p><button id="retry-connection" type="button">Проверить снова</button></div>
+      <section class="conversation" id="conversation" aria-label="Переписка с помощником" tabindex="0">
+        <div class="welcome" id="welcome"><div class="welcome-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M6 5h20v16H15l-7 6v-6H6zM11 11h10m-10 5h6"/></svg></div><span class="eyebrow">НАЧНЁМ С ВАШЕГО ВОПРОСА</span><h2>С чем нужна помощь?</h2><p>Опишите задачу своими словами.<br>Помощник подберёт инструкцию и объяснит порядок действий.</p><div class="suggestions"><button class="suggestion" type="button" data-question="Как добавить работу в спецификацию?"><span class="suggestion-icon" aria-hidden="true">≡</span><span><strong>Спецификации</strong><small>Как добавить работу?</small></span><span class="suggestion-arrow" aria-hidden="true">↗</span></button><button class="suggestion" type="button" data-question="Как сформировать акт КС-2?"><span class="suggestion-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg></span><span><strong>Документы</strong><small>Как сформировать КС-2?</small></span><span class="suggestion-arrow" aria-hidden="true">↗</span></button></div><span class="suggestions-hint">Можно выбрать пример или написать свой вопрос</span></div>
+        <div class="messages" id="messages" role="log" aria-live="polite" aria-relevant="additions text" aria-atomic="false"></div>
+        <div class="activity" id="activity" role="status" hidden><span class="typing-dots" aria-hidden="true"><i></i><i></i><i></i></span><span id="activity-text">Ищу подходящие материалы…</span></div>
+      </section>
+      <div class="support-strip"><span>Нужна дополнительная помощь?</span><div><button type="button" class="support-placeholder" disabled aria-describedby="support-soon">Написать специалисту</button><span id="support-soon">Скоро</span></div></div>
+      <div class="composer-area"><div id="form-error" class="form-error" role="alert" hidden></div><form id="message-form" class="composer"><label class="sr-only" for="question">Ваш вопрос о работе в СтройкAI</label><textarea id="question" name="question" rows="2" maxlength="2000" placeholder="Напишите вопрос о работе в СтройкAI…" aria-describedby="input-help character-count" required></textarea><div class="composer-bottom"><span id="character-count">0 / 2000</span><button type="submit" id="send-button" disabled><span>Отправить</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 14-7-5 14-3-6zm6 1 8-8"/></svg></button></div></form><div class="composer-help"><span id="input-help">Не указывайте в вопросах пароли, чужие персональные данные и закрытые сведения.</span><span class="keyboard-hint">Enter — отправить · Shift + Enter — новая строка</span></div></div>
+      <footer class="company-footer" aria-label="Информация о компании">
+        <div class="footer-main"><span>© 2026 СтройкAI</span><a href="https://stroykai.com/" target="_blank" rel="noopener noreferrer">Сайт компании ↗</a><details><summary>Контакты компании</summary><div class="footer-contacts"><strong>СтройкAI</strong><span>Россия, г. Новосибирск</span><a href="mailto:info@stroykai.com">info@stroykai.com</a><a href="tel:+79891066547">+7 (989) 106-65-47</a><a href="https://stroykai.com/privacy-policy" target="_blank" rel="noopener noreferrer">Политика конфиденциальности сайта ↗</a></div></details></div>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
