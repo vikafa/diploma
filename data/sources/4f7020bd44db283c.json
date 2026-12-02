@@ -1,0 +1,2014 @@
+{
+  "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/smennyy-otchet",
+  "payload": {
+    "props": {
+      "pageProps": {
+        "data": {
+          "markdown": "## Добавление сменного отчета\n\nЗаполнение сменного отчета выполняется в интерфейсе задачи типа «**Производство**» на вкладке «**Отчет сменный**», доступной в блоке «**Действия**».\n\n<note>\n\nВкладка «**Отчет сменный**» доступна для внесения данных только при условии, что задача находится в статусе «**В работе**».\n\n</note>\n\n![](./smennyy-otchet.png){width=2937px height=1736px}\n\n### Выбор подпроцесса\n\nДля ввода данных в поле «**Название**» выберите подпроцесс, по которому необходимо сформировать сменный отчет.\n\nВ начале выпадающего списка отображаются подпроцессы, включенные в заказ-наряд.\n\n![](./smennyy-otchet-2.png){width=2194px height=760px}\n\n\n\nВнизу списка, под пометкой «Вне заявки», отображаются подпроцессы, присутствующие в выбранной(ых) спецификации(ях), но отсутствующие в заказ-наряде.\n\n![](./smennyy-otchet-3.png){width=2191px height=747px}\n\n\n\nЕсли выбранный подпроцесс присутствует в нескольких спецификациях, в поле «**Идентификатор**» необходимо указать конкретную спецификацию, для которой формируется сменный отчет.\n\n![](./smennyy-otchet-4.png){width=2164px height=753px}\n\n\n\n### Отображение ресурсов\n\nПосле выбора подпроцесса система отобразит все ресурсы, участвующие в заказ-наряде и относящиеся к выбранному подпроцессу.\n\n<note type=\"info\">\n\nРесурсы типов «**Персонал**» и «**Техника**» будут показаны в сменном отчете только при условии, что в задаче используется сменный табель и соответствующие данные заполнены на вкладке «**Сменный табель**».\n\n</note>\n\nДля ресурсов (материал, инструмент, КЛК‑материал, крепеж, расходный материал, топливо) необходимо выбрать конкретный списываемый ресурс -- выбор осуществляется по номенклатурному наименованию.\n\n![](./smennyy-otchet-5.png){width=2170px height=1348px}\n\n\\\nЕсли в отчете указываются единотипные ресурсы с разными номенклатурными наименованиями, нажмите кнопку «Номенклатура» и укажите второе и последующие наименования.\n\n![](./smennyy-otchet-6.png){width=2160px height=1261px}\n\n### Описание полей сменного отчета\n\n-  **Идентификатор** -- поле «**Сектор/Оси**». Обязательное для заполнения при создании сменного отчета.\n\n![](./smennyy-otchet-7.png){width=1841px height=1306px}\n\n\n\n-  **Выполнено/Затрачено** (по подпроцессу). Обязательное поле для создания сменного отчета.\n\n![](./smennyy-otchet-8.png){width=2149px height=1260px}\n\n\n\n-  **Выполнено/Затрачено** (по ресурсу). Поле необязательно для заполнения в отношении ресурсов, автоматически подгруженных системой.\n\n![](./smennyy-otchet-9.png){width=2170px height=1243px}\n\n\n\n-  **Прикрепить файл**. Предоставляет возможность прикрепления документов, фотографий и прочих файлов к сменному отчету.\n\n![](./smennyy-otchet-10.png){width=2160px height=1266px}\n\n\n\n-  **Кнопка «−» (минус)**. Позволяет скрыть автоматически подгруженный ресурс для удобства просмотра. После нажатия станет доступна кнопка «**Показать скрытые ресурсы**».\n\n![](./smennyy-otchet-11.png){width=2128px height=1240px}\n\n![](./smennyy-otchet-18.png){width=2121px height=1318px}\n\n\n\n-  **Кнопка «Корзина»**. Удаляет выбранный подпроцесс из формы сменного отчета.\n\n![](./smennyy-otchet-12.png){width=2156px height=1235px}\n\n### Добавление ресурса вручную\n\nЕсли в списке автоматически подгруженных ресурсов отсутствует необходимый ресурс, нажмите кнопку «**Добавить ресурс**» и выполните следующие действия:\n\n![](./smennyy-otchet-13.png){width=2127px height=1233px}\n\n\n\nВыберите «**Тип ресурса**».\n\n![](./smennyy-otchet-14.png){width=1861px height=1390px}\n\n\n\nУкажите «**Наименование ресурса**». Выпадающий список предложит ресурсы, помеченные как «Вне заявки» и «Вне расчёта» -- можно выбрать один из них либо ввести полное наименование самостоятельно и нажать «Создать \\<наименование>».\n\n![](./smennyy-otchet-15.png){width=2172px height=1408px}\n\n![](./smennyy-otchet-17.png){width=2138px height=1375px}\n\n\n\nДля ресурса типа «Техника» обязательно укажите государственный номер.\n\nДля ресурса типа «Персонал» обязательно укажите ФИО.\n\nДля ресурсов типов «Инструмент», «КЛК‑материал», «Крепеж», «Расходный материал», «Топливо» укажите единицу измерения.\n\n### Условия допустимости количеств по ресурсам\n\nДля ресурсов категорий: материал, инструмент, КЛК‑материал, крепеж, расходный материал, топливо -- остаток на [складе](./../../../sklad) по соответствующему ресурсу должен быть больше нуля и не менее количества, указанного в поле «Выполнено/Затрачено».\n\n![](./smennyy-otchet-16.png){width=2110px height=1194px}\n\n\n\nДля ресурсов «Персонал» и «Техника» значение в поле «Выполнено/Затрачено» не должно превышать остаток к распределению по соответствующему ресурсу.\n\n![](./smennyy-otchet-19.png){width=2106px height=1215px}\n\n\n\n### Создание отчета\n\nПосле заполнения всех необходимых полей нажмите кнопку «Создать сменный отчет».\n\n<note>\n\nВажное условие: для возможности создания сменного отчёта все задачи типа «Обеспечения» в категориях «Кадры», «Спецтехника» и «Снабжение» должны находиться в статусе «Готово».\n\n</note>\n\n![](./smennyy-otchet-20.png){width=2117px height=1222px}\n\n\n\n## Редактирование сменного отчета\n\nДля редактирования нажмите кнопку «**Редактировать**».\n\n![](./smennyy-otchet-21.png){width=2148px height=575px}\n\nВнесите необходимые изменения в поля отчета.Для сохранения внесенных изменений нажмите кнопку «**Сохранить изменения**».\n\n![](./smennyy-otchet-22.png){width=1861px height=1527px}\n\n\n\nДля выхода из режима редактирования без сохранения нажмите кнопку «**Отменить редактирование**».\n\n![](./smennyy-otchet-23.png){width=1876px height=1511px}\n\n\n\n## Удаление сменного отчета\n\nДля удаления сменного отчета нажмите кнопку «**Корзина**» рядом с соответствующим отчетом.\n\n![](./smennyy-otchet-24.png){width=1848px height=752px}\n\n\n\nПодтвердите операцию удаления, нажав кнопку «**Удалить**» в диалоговом окне «Удалить сменный отчет».\n\n![](./smennyy-otchet-25.png){width=683px height=303px}\n\n\n\nДля отмены удаления закройте окно, нажав кнопку «**Х**» в правом верхнем углу.\n\n![](./smennyy-otchet-26.png){width=693px height=303px}\n\n\n\n## Видеоинструкция \n\n<video path=\"https://drive.google.com/file/d/1nuHhlmHkYjNdDrOQ08EjIBRsj9r5ClAz/view?usp=share_link\"/>",
+          "articleContentRender": "{\"$$mdtype\":\"Tag\",\"name\":\"article\",\"attributes\":{},\"children\":[{\"$$mdtype\":\"Tag\",\"name\":\"Heading\",\"attributes\":{\"level\":2,\"id\":\"добавление-сменного-отчета\",\"isCustomId\":false},\"children\":[\"Добавление сменного отчета\"]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Заполнение сменного отчета выполняется в интерфейсе задачи типа «\",{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Производство\"]},\"» на вкладке «\",{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Отчет сменный\"]},\"», доступной в блоке «\",{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Действия\"]},\"».\"]},{\"type\":\"note\",\"attrs\":{\"title\":\"\",\"type\":\"note\",\"collapsed\":false},\"content\":[{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Вкладка «\",{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Отчет сменный\"]},\"» доступна для внесения данных только при условии, что задача находится в статусе «\",{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"В работе\"]},\"».\"]}]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"2937px\",\"height\":\"1736px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"Heading\",\"attributes\":{\"level\":3,\"id\":\"выбор-подпроцесса\",\"isCustomId\":false},\"children\":[\"Выбор подпроцесса\"]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Для ввода данных в поле «\",{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Название\"]},\"» выберите подпроцесс, по которому необходимо сформировать сменный отчет.\"]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"В начале выпадающего списка отображаются подпроцессы, включенные в заказ-наряд.\"]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-2.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"2194px\",\"height\":\"760px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Внизу списка, под пометкой «Вне заявки», отображаются подпроцессы, присутствующие в выбранной(ых) спецификации(ях), но отсутствующие в заказ-наряде.\"]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-3.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"2191px\",\"height\":\"747px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Если выбранный подпроцесс присутствует в нескольких спецификациях, в поле «\",{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Идентификатор\"]},\"» необходимо указать конкретную спецификацию, для которой формируется сменный отчет.\"]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-4.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"2164px\",\"height\":\"753px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"Heading\",\"attributes\":{\"level\":3,\"id\":\"отображение-ресурсов\",\"isCustomId\":false},\"children\":[\"Отображение ресурсов\"]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"После выбора подпроцесса система отобразит все ресурсы, участвующие в заказ-наряде и относящиеся к выбранному подпроцессу.\"]},{\"type\":\"note\",\"attrs\":{\"title\":\"\",\"type\":\"info\",\"collapsed\":false},\"content\":[{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Ресурсы типов «\",{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Персонал\"]},\"» и «\",{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Техника\"]},\"» будут показаны в сменном отчете только при условии, что в задаче используется сменный табель и соответствующие данные заполнены на вкладке «\",{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Сменный табель\"]},\"».\"]}]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Для ресурсов (материал, инструмент, КЛК‑материал, крепеж, расходный материал, топливо) необходимо выбрать конкретный списываемый ресурс — выбор осуществляется по номенклатурному наименованию.\"]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-5.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"2170px\",\"height\":\"1348px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[{\"$$mdtype\":\"Tag\",\"name\":\"br\",\"attributes\":{},\"children\":[]},\"Если в отчете указываются единотипные ресурсы с разными номенклатурными наименованиями, нажмите кнопку «Номенклатура» и укажите второе и последующие наименования.\"]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-6.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"2160px\",\"height\":\"1261px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"Heading\",\"attributes\":{\"level\":3,\"id\":\"описание-полей-сменного-отчета\",\"isCustomId\":false},\"children\":[\"Описание полей сменного отчета\"]},{\"type\":\"bulletList\",\"attrs\":{\"tight\":true,\"containTaskList\":false,\"depth\":0},\"content\":[{\"type\":\"listItem\",\"attrs\":{\"isTaskItem\":null,\"checked\":null},\"content\":[{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Идентификатор\"]},\" — поле «\",{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Сектор/Оси\"]},\"». Обязательное для заполнения при создании сменного отчета.\"]}]}]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-7.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"1841px\",\"height\":\"1306px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[]},{\"type\":\"bulletList\",\"attrs\":{\"tight\":true,\"containTaskList\":false,\"depth\":0},\"content\":[{\"type\":\"listItem\",\"attrs\":{\"isTaskItem\":null,\"checked\":null},\"content\":[{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Выполнено/Затрачено\"]},\" (по подпроцессу). Обязательное поле для создания сменного отчета.\"]}]}]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-8.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"2149px\",\"height\":\"1260px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[]},{\"type\":\"bulletList\",\"attrs\":{\"tight\":true,\"containTaskList\":false,\"depth\":0},\"content\":[{\"type\":\"listItem\",\"attrs\":{\"isTaskItem\":null,\"checked\":null},\"content\":[{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Выполнено/Затрачено\"]},\" (по ресурсу). Поле необязательно для заполнения в отношении ресурсов, автоматически подгруженных системой.\"]}]}]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-9.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"2170px\",\"height\":\"1243px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[]},{\"type\":\"bulletList\",\"attrs\":{\"tight\":true,\"containTaskList\":false,\"depth\":0},\"content\":[{\"type\":\"listItem\",\"attrs\":{\"isTaskItem\":null,\"checked\":null},\"content\":[{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Прикрепить файл\"]},\". Предоставляет возможность прикрепления документов, фотографий и прочих файлов к сменному отчету.\"]}]}]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-10.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"2160px\",\"height\":\"1266px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[]},{\"type\":\"bulletList\",\"attrs\":{\"tight\":true,\"containTaskList\":false,\"depth\":0},\"content\":[{\"type\":\"listItem\",\"attrs\":{\"isTaskItem\":null,\"checked\":null},\"content\":[{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Кнопка «−» (минус)\"]},\". Позволяет скрыть автоматически подгруженный ресурс для удобства просмотра. После нажатия станет доступна кнопка «\",{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Показать скрытые ресурсы\"]},\"».\"]}]}]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-11.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"2128px\",\"height\":\"1240px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-18.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"2121px\",\"height\":\"1318px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[]},{\"type\":\"bulletList\",\"attrs\":{\"tight\":true,\"containTaskList\":false,\"depth\":0},\"content\":[{\"type\":\"listItem\",\"attrs\":{\"isTaskItem\":null,\"checked\":null},\"content\":[{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Кнопка «Корзина»\"]},\". Удаляет выбранный подпроцесс из формы сменного отчета.\"]}]}]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-12.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"2156px\",\"height\":\"1235px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"Heading\",\"attributes\":{\"level\":3,\"id\":\"добавление-ресурса-вручную\",\"isCustomId\":false},\"children\":[\"Добавление ресурса вручную\"]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Если в списке автоматически подгруженных ресурсов отсутствует необходимый ресурс, нажмите кнопку «\",{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Добавить ресурс\"]},\"» и выполните следующие действия:\"]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-13.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"2127px\",\"height\":\"1233px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Выберите «\",{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Тип ресурса\"]},\"».\"]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-14.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"1861px\",\"height\":\"1390px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Укажите «\",{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Наименование ресурса\"]},\"». Выпадающий список предложит ресурсы, помеченные как «Вне заявки» и «Вне расчёта» — можно выбрать один из них либо ввести полное наименование самостоятельно и нажать «Создать <наименование>».\"]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-15.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"2172px\",\"height\":\"1408px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-17.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"2138px\",\"height\":\"1375px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Для ресурса типа «Техника» обязательно укажите государственный номер.\"]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Для ресурса типа «Персонал» обязательно укажите ФИО.\"]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Для ресурсов типов «Инструмент», «КЛК‑материал», «Крепеж», «Расходный материал», «Топливо» укажите единицу измерения.\"]},{\"$$mdtype\":\"Tag\",\"name\":\"Heading\",\"attributes\":{\"level\":3,\"id\":\"условия-допустимости-количеств-по-ресурсам\",\"isCustomId\":false},\"children\":[\"Условия допустимости количеств по ресурсам\"]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Для ресурсов категорий: материал, инструмент, КЛК‑материал, крепеж, расходный материал, топливо — остаток на \",{\"$$mdtype\":\"Tag\",\"name\":\"Link\",\"attributes\":{\"href\":\"/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/sklad\",\"resourcePath\":\"./../../../sklad/_index.md\",\"hash\":\"\",\"isFile\":false},\"children\":[\"складе\"]},\" по соответствующему ресурсу должен быть больше нуля и не менее количества, указанного в поле «Выполнено/Затрачено».\"]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-16.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"2110px\",\"height\":\"1194px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Для ресурсов «Персонал» и «Техника» значение в поле «Выполнено/Затрачено» не должно превышать остаток к распределению по соответствующему ресурсу.\"]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-19.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"2106px\",\"height\":\"1215px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"Heading\",\"attributes\":{\"level\":3,\"id\":\"создание-отчета\",\"isCustomId\":false},\"children\":[\"Создание отчета\"]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"После заполнения всех необходимых полей нажмите кнопку «Создать сменный отчет».\"]},{\"type\":\"note\",\"attrs\":{\"title\":\"\",\"type\":\"note\",\"collapsed\":false},\"content\":[{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Важное условие: для возможности создания сменного отчёта все задачи типа «Обеспечения» в категориях «Кадры», «Спецтехника» и «Снабжение» должны находиться в статусе «Готово».\"]}]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-20.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"2117px\",\"height\":\"1222px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"Heading\",\"attributes\":{\"level\":2,\"id\":\"редактирование-сменного-отчета\",\"isCustomId\":false},\"children\":[\"Редактирование сменного отчета\"]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Для редактирования нажмите кнопку «\",{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Редактировать\"]},\"».\"]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-21.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"2148px\",\"height\":\"575px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Внесите необходимые изменения в поля отчета.Для сохранения внесенных изменений нажмите кнопку «\",{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Сохранить изменения\"]},\"».\"]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-22.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"1861px\",\"height\":\"1527px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Для выхода из режима редактирования без сохранения нажмите кнопку «\",{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Отменить редактирование\"]},\"».\"]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-23.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"1876px\",\"height\":\"1511px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"Heading\",\"attributes\":{\"level\":2,\"id\":\"удаление-сменного-отчета\",\"isCustomId\":false},\"children\":[\"Удаление сменного отчета\"]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Для удаления сменного отчета нажмите кнопку «\",{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Корзина\"]},\"» рядом с соответствующим отчетом.\"]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-24.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"1848px\",\"height\":\"752px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Подтвердите операцию удаления, нажав кнопку «\",{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Удалить\"]},\"» в диалоговом окне «Удалить сменный отчет».\"]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-25.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"683px\",\"height\":\"303px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[\"Для отмены удаления закройте окно, нажав кнопку «\",{\"$$mdtype\":\"Tag\",\"name\":\"strong\",\"attributes\":{},\"children\":[\"Х\"]},\"» в правом верхнем углу.\"]},{\"$$mdtype\":\"Tag\",\"name\":\"Image\",\"attributes\":{\"src\":\"./smennyy-otchet-26.png\",\"alt\":\"\",\"crop\":{\"x\":0,\"y\":0,\"w\":100,\"h\":100},\"title\":null,\"scale\":null,\"objects\":[],\"width\":\"693px\",\"height\":\"303px\",\"comment\":{\"id\":null},\"float\":null},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"p\",\"attributes\":{},\"children\":[]},{\"$$mdtype\":\"Tag\",\"name\":\"Heading\",\"attributes\":{\"level\":2,\"id\":\"видеоинструкция\",\"isCustomId\":false},\"children\":[\"Видеоинструкция\"]},{\"$$mdtype\":\"Tag\",\"name\":\"Video\",\"attributes\":{\"title\":null,\"path\":\"https://drive.google.com/file/d/1nuHhlmHkYjNdDrOQ08EjIBRsj9r5ClAz/view?usp=share_link\",\"isLink\":true,\"comment\":{\"id\":null}},\"children\":[]}]}",
+          "articleContentEdit": null,
+          "articleProps": {
+            "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/smennyy-otchet",
+            "logicPath": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/smennyy-otchet",
+            "fileName": "smennyy-otchet",
+            "ref": {
+              "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/smennyy-otchet/_index.md",
+              "storageId": "GitTree@new-catalog"
+            },
+            "title": "Сменный отчет",
+            "description": "",
+            "tocItems": [
+              {
+                "level": 2,
+                "title": "Добавление сменного отчета",
+                "url": "#добавление-сменного-отчета",
+                "items": [
+                  {
+                    "level": 3,
+                    "title": "Выбор подпроцесса",
+                    "url": "#выбор-подпроцесса",
+                    "items": []
+                  },
+                  {
+                    "level": 3,
+                    "title": "Отображение ресурсов",
+                    "url": "#отображение-ресурсов",
+                    "items": []
+                  },
+                  {
+                    "level": 3,
+                    "title": "Описание полей сменного отчета",
+                    "url": "#описание-полей-сменного-отчета",
+                    "items": []
+                  },
+                  {
+                    "level": 3,
+                    "title": "Добавление ресурса вручную",
+                    "url": "#добавление-ресурса-вручную",
+                    "items": []
+                  },
+                  {
+                    "level": 3,
+                    "title": "Условия допустимости количеств по ресурсам",
+                    "url": "#условия-допустимости-количеств-по-ресурсам",
+                    "items": []
+                  },
+                  {
+                    "level": 3,
+                    "title": "Создание отчета",
+                    "url": "#создание-отчета",
+                    "items": []
+                  }
+                ]
+              },
+              {
+                "level": 2,
+                "title": "Редактирование сменного отчета",
+                "url": "#редактирование-сменного-отчета",
+                "items": []
+              },
+              {
+                "level": 2,
+                "title": "Удаление сменного отчета",
+                "url": "#удаление-сменного-отчета",
+                "items": []
+              },
+              {
+                "level": 2,
+                "title": "Видеоинструкция",
+                "url": "#видеоинструкция",
+                "items": []
+              }
+            ],
+            "properties": [],
+            "errorCode": null,
+            "welcome": null,
+            "template": null,
+            "fields": [],
+            "questions": {},
+            "quiz": null,
+            "searchPhrases": []
+          },
+          "catalogProps": {
+            "notFound": false,
+            "link": {
+              "name": "new-catalog",
+              "pathname": "/new-catalog",
+              "logo": null,
+              "title": "Пошаговая инструкция для системы СтройкAI ",
+              "query": {},
+              "group": null,
+              "style": null,
+              "description": null,
+              "order": 999999,
+              "broken": null,
+              "isCloning": false,
+              "cloneCancelDisabled": false,
+              "redirectOnClone": null
+            },
+            "relatedLinks": [],
+            "contactEmail": null,
+            "name": "new-catalog",
+            "title": "Пошаговая инструкция для системы СтройкAI ",
+            "language": null,
+            "properties": [
+              {
+                "name": "hierarchy",
+                "values": [
+                  "child-to-current"
+                ],
+                "style": "blue",
+                "type": "Enum"
+              }
+            ],
+            "repositoryName": "new-catalog",
+            "repositoryError": null,
+            "sourceName": "git.stroykai.com",
+            "userInfo": null,
+            "docroot": "",
+            "supportedLanguages": [],
+            "syntax": "XML"
+          },
+          "rootRef": null,
+          "itemLinks": [
+            {
+              "ref": {
+                "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/_index.md",
+                "storageId": "GitTree@new-catalog"
+              },
+              "icon": null,
+              "title": "Пошаговая инструкция для системы СтройкAI",
+              "type": "category",
+              "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai",
+              "external": null,
+              "query": {},
+              "isCurrentLink": false,
+              "items": [
+                {
+                  "ref": {
+                    "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/instrukciya-po-vkhodu-v-sistemu-i-vosstanovleniyu/_index.md",
+                    "storageId": "GitTree@new-catalog"
+                  },
+                  "icon": null,
+                  "title": "Инструкция по входу в систему и восстановлению пароля",
+                  "type": "category",
+                  "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/instrukciya-po-vkhodu-v-sistemu-i-vosstanovleniyu",
+                  "external": null,
+                  "query": {},
+                  "isCurrentLink": false,
+                  "items": [
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/instrukciya-po-vkhodu-v-sistemu-i-vosstanovleniyu/vkhod-v-sistemu.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Вход в систему",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/instrukciya-po-vkhodu-v-sistemu-i-vosstanovleniyu/vkhod-v-sistemu",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/instrukciya-po-vkhodu-v-sistemu-i-vosstanovleniyu/vosstanovlenie-parolya.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Восстановление пароля",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/instrukciya-po-vkhodu-v-sistemu-i-vosstanovleniyu/vosstanovlenie-parolya",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    }
+                  ],
+                  "existContent": true,
+                  "isExpanded": false,
+                  "filter": null
+                },
+                {
+                  "ref": {
+                    "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/_index.md",
+                    "storageId": "GitTree@new-catalog"
+                  },
+                  "icon": null,
+                  "title": "Задачи",
+                  "type": "category",
+                  "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi",
+                  "external": null,
+                  "query": {},
+                  "isCurrentLink": false,
+                  "items": [
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/obschie-svedeniya.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Общие сведения",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/obschie-svedeniya",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/filtry/_index.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Фильтры",
+                      "type": "category",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/filtry",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "items": [
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/filtry/filtr-po-statusu-zadachi.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Фильтр по статусу задачи",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/filtry/filtr-po-statusu-zadachi",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/filtry/panel-filtrov.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Панель фильтров",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/filtry/panel-filtrov",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/filtry/poiskovaya-stroka.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Поисковая строка",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/filtry/poiskovaya-stroka",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/filtry/knopka-filtr.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Кнопка “Фильтр”",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/filtry/knopka-filtr",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        }
+                      ],
+                      "existContent": true,
+                      "isExpanded": false,
+                      "filter": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/dobavlenie-zadachi/_index.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Добавление задачи",
+                      "type": "category",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/dobavlenie-zadachi",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "items": [
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/dobavlenie-zadachi/obychnoe-okno-sozdaniya.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Обычное окно создания",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/dobavlenie-zadachi/obychnoe-okno-sozdaniya",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/dobavlenie-zadachi/rasshirennaya-forma-dobavit-zadachu-2.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Расширенная форма «Добавить задачу»",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/dobavlenie-zadachi/rasshirennaya-forma-dobavit-zadachu-2",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/dobavlenie-zadachi/regulyarnaya-zadacha.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Регулярная задача ",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/dobavlenie-zadachi/regulyarnaya-zadacha",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/dobavlenie-zadachi/videoinstrukciya.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Видеоинструкция ",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/dobavlenie-zadachi/videoinstrukciya",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        }
+                      ],
+                      "existContent": true,
+                      "isExpanded": false,
+                      "filter": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/kartochka-zadachi-prosmotr-redaktirovanie/_index.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Карточка задачи (просмотр/редактирование)",
+                      "type": "category",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/kartochka-zadachi-prosmotr-redaktirovanie",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "items": [
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/kartochka-zadachi-prosmotr-redaktirovanie/skhema-statusov.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Схема статусов",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/kartochka-zadachi-prosmotr-redaktirovanie/skhema-statusov",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        }
+                      ],
+                      "existContent": true,
+                      "isExpanded": false,
+                      "filter": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/udalenie-zadachi.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Удаление задачи",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/udalenie-zadachi",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/uchastniki-zadachi.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Участники задачи",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/uchastniki-zadachi",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/_index.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Тип задачи “Производство”",
+                      "type": "category",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "items": [
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/dobavlenie-zadachi.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Добавление задачи",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/dobavlenie-zadachi",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/zapolnenie-zakaz-naryada.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Заполнение заказ наряда",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/zapolnenie-zakaz-naryada",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/nachalo-raboty-po-zakaz-naryadu.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Начало работы по заказ-наряду",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/nachalo-raboty-po-zakaz-naryadu",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/redaktirovanie-zadachi-zakaz-naryada/_index.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Редактирование заказ-наряда",
+                          "type": "category",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/redaktirovanie-zadachi-zakaz-naryada",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "items": [],
+                          "existContent": true,
+                          "isExpanded": false,
+                          "filter": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/smennyy-tabel.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Сменный табель",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/smennyy-tabel",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/smennyy-otchet/_index.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Сменный отчет",
+                          "type": "category",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/smennyy-otchet",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": true,
+                          "items": [],
+                          "existContent": true,
+                          "isExpanded": true,
+                          "filter": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/videoinstrukciya.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Видеоинструкция ",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/videoinstrukciya",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        }
+                      ],
+                      "existContent": true,
+                      "isExpanded": true,
+                      "filter": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/_index.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Тип задачи “Обеспечение”",
+                      "type": "category",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "items": [
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/obschaya-informaciya.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Общая информация",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/obschaya-informaciya",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/dobavlenie-zadachi.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Добавление задачи",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/dobavlenie-zadachi",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/redaktirovanie-rabota-s-zadachey-tip-obespecheni/_index.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Редактирование/работа с задачей тип “Обеспечение”",
+                          "type": "category",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/redaktirovanie-rabota-s-zadachey-tip-obespecheni",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "items": [
+                            {
+                              "ref": {
+                                "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/redaktirovanie-rabota-s-zadachey-tip-obespecheni/kategoriya-kadry.md",
+                                "storageId": "GitTree@new-catalog"
+                              },
+                              "icon": null,
+                              "title": "Категория «Кадры»",
+                              "type": "article",
+                              "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/redaktirovanie-rabota-s-zadachey-tip-obespecheni/kategoriya-kadry",
+                              "external": null,
+                              "query": {},
+                              "isCurrentLink": false,
+                              "alwaysShow": null
+                            },
+                            {
+                              "ref": {
+                                "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/redaktirovanie-rabota-s-zadachey-tip-obespecheni/kategoriya-snabzhenie.md",
+                                "storageId": "GitTree@new-catalog"
+                              },
+                              "icon": null,
+                              "title": "Категория “Снабжение”",
+                              "type": "article",
+                              "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/redaktirovanie-rabota-s-zadachey-tip-obespecheni/kategoriya-snabzhenie",
+                              "external": null,
+                              "query": {},
+                              "isCurrentLink": false,
+                              "alwaysShow": null
+                            },
+                            {
+                              "ref": {
+                                "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/redaktirovanie-rabota-s-zadachey-tip-obespecheni/kategoriya-spectekhnika.md",
+                                "storageId": "GitTree@new-catalog"
+                              },
+                              "icon": null,
+                              "title": "Категория “Спецтехника”",
+                              "type": "article",
+                              "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/redaktirovanie-rabota-s-zadachey-tip-obespecheni/kategoriya-spectekhnika",
+                              "external": null,
+                              "query": {},
+                              "isCurrentLink": false,
+                              "alwaysShow": null
+                            }
+                          ],
+                          "existContent": true,
+                          "isExpanded": false,
+                          "filter": null
+                        }
+                      ],
+                      "existContent": true,
+                      "isExpanded": false,
+                      "filter": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-ispolnitelnaya/_index.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Тип задачи «Исполнительная»",
+                      "type": "category",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-ispolnitelnaya",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "items": [
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-ispolnitelnaya/dobavlenie-zadachi.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Добавление задачи ",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-ispolnitelnaya/dobavlenie-zadachi",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-ispolnitelnaya/redaktirovanie-rabota-s-zadachey.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Редактирование/работа с задачей",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-ispolnitelnaya/redaktirovanie-rabota-s-zadachey",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        }
+                      ],
+                      "existContent": true,
+                      "isExpanded": false,
+                      "filter": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-priemka-materiala.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Тип задачи «Приемка материала» ",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-priemka-materiala",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-priemka-peremescheniya.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Тип задачи «Приемка перемещения» ",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-priemka-peremescheniya",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    }
+                  ],
+                  "existContent": true,
+                  "isExpanded": true,
+                  "filter": null
+                },
+                {
+                  "ref": {
+                    "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/_index.md",
+                    "storageId": "GitTree@new-catalog"
+                  },
+                  "icon": null,
+                  "title": "Проекты",
+                  "type": "category",
+                  "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty",
+                  "external": null,
+                  "query": {},
+                  "isCurrentLink": false,
+                  "items": [
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/dobavlenie-proekta/_index.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Добавление проекта",
+                      "type": "category",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/dobavlenie-proekta",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "items": [],
+                      "existContent": true,
+                      "isExpanded": false,
+                      "filter": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/osnovnye-elementy-razdela.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Основные элементы раздела",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/osnovnye-elementy-razdela",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/upravlenie-otobrazheniem.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Управление отображением",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/upravlenie-otobrazheniem",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/kartochki-proektov.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Карточки проектов",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/kartochki-proektov",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/redaktirovanie-proekta.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Редактирование проекта ",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/redaktirovanie-proekta",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/udalenie-proekta.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Удаление проекта",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/udalenie-proekta",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/videoinstrukciya.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Видеоинструкция",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/videoinstrukciya",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    }
+                  ],
+                  "existContent": true,
+                  "isExpanded": false,
+                  "filter": null
+                },
+                {
+                  "ref": {
+                    "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dogovory/_index.md",
+                    "storageId": "GitTree@new-catalog"
+                  },
+                  "icon": null,
+                  "title": "Договоры",
+                  "type": "category",
+                  "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dogovory",
+                  "external": null,
+                  "query": {},
+                  "isCurrentLink": false,
+                  "items": [
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dogovory/dobavlenie-dogovora.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Добавление договора ",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dogovory/dobavlenie-dogovora",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dogovory/osnovnye-elementy-razdela.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Основные элементы раздела",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dogovory/osnovnye-elementy-razdela",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dogovory/dopolnitelnoe-soglashenie.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Дополнительное соглашение",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dogovory/dopolnitelnoe-soglashenie",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dogovory/redaktirovanie-dogovora.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Редактирование договора",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dogovory/redaktirovanie-dogovora",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dogovory/udalenie-dogovora.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Удаление договора",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dogovory/udalenie-dogovora",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    }
+                  ],
+                  "existContent": true,
+                  "isExpanded": false,
+                  "filter": null
+                },
+                {
+                  "ref": {
+                    "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/_index.md",
+                    "storageId": "GitTree@new-catalog"
+                  },
+                  "icon": null,
+                  "title": "Спецификация",
+                  "type": "category",
+                  "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya",
+                  "external": null,
+                  "query": {},
+                  "isCurrentLink": false,
+                  "items": [
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/dobavlenie-specifikacii/_index.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Добавление спецификации",
+                      "type": "category",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/dobavlenie-specifikacii",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "items": [],
+                      "existContent": true,
+                      "isExpanded": false,
+                      "filter": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/redaktirovanie-osnovnykh-dannykh-specifikacii.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Редактирование основных данных спецификации",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/redaktirovanie-osnovnykh-dannykh-specifikacii",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/perenos-specifikacii.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Перенос спецификации",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/perenos-specifikacii",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/udalenie-specifikacii.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Удаление спецификации",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/udalenie-specifikacii",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/prosmotr-redaktirovanie-dannykh-samoy-specifikaci/_index.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Работа со спецификацией ",
+                      "type": "category",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/prosmotr-redaktirovanie-dannykh-samoy-specifikaci",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "items": [
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/prosmotr-redaktirovanie-dannykh-samoy-specifikaci/raschet-specifikacii.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Расчет спецификации",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/prosmotr-redaktirovanie-dannykh-samoy-specifikaci/raschet-specifikacii",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/prosmotr-redaktirovanie-dannykh-samoy-specifikaci/upravlenie-dannymi-specifikacii/_index.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Управление данными спецификации",
+                          "type": "category",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/prosmotr-redaktirovanie-dannykh-samoy-specifikaci/upravlenie-dannymi-specifikacii",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "items": [],
+                          "existContent": true,
+                          "isExpanded": false,
+                          "filter": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/prosmotr-redaktirovanie-dannykh-samoy-specifikaci/naznachenie-cen.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Назначение цен ",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/prosmotr-redaktirovanie-dannykh-samoy-specifikaci/naznachenie-cen",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        }
+                      ],
+                      "existContent": true,
+                      "isExpanded": false,
+                      "filter": null
+                    }
+                  ],
+                  "existContent": true,
+                  "isExpanded": false,
+                  "filter": null
+                },
+                {
+                  "ref": {
+                    "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/_index.md",
+                    "storageId": "GitTree@new-catalog"
+                  },
+                  "icon": null,
+                  "title": "Настройки",
+                  "type": "category",
+                  "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki",
+                  "external": null,
+                  "query": {},
+                  "isCurrentLink": false,
+                  "items": [
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kontragenty/_index.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Контрагенты",
+                      "type": "category",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kontragenty",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "items": [
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kontragenty/dobavlenie-kontragenta.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Добавление контрагента",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kontragenty/dobavlenie-kontragenta",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kontragenty/redaktirovanie-kontragenta/_index.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Редактирование контрагента",
+                          "type": "category",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kontragenty/redaktirovanie-kontragenta",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "items": [
+                            {
+                              "ref": {
+                                "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kontragenty/redaktirovanie-kontragenta/razdel-informaciya.md",
+                                "storageId": "GitTree@new-catalog"
+                              },
+                              "icon": null,
+                              "title": "Раздел “Информация”",
+                              "type": "article",
+                              "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kontragenty/redaktirovanie-kontragenta/razdel-informaciya",
+                              "external": null,
+                              "query": {},
+                              "isCurrentLink": false,
+                              "alwaysShow": null
+                            },
+                            {
+                              "ref": {
+                                "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kontragenty/redaktirovanie-kontragenta/razdel-bankovskie-scheta.md",
+                                "storageId": "GitTree@new-catalog"
+                              },
+                              "icon": null,
+                              "title": "Раздел “Банковские счета”",
+                              "type": "article",
+                              "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kontragenty/redaktirovanie-kontragenta/razdel-bankovskie-scheta",
+                              "external": null,
+                              "query": {},
+                              "isCurrentLink": false,
+                              "alwaysShow": null
+                            },
+                            {
+                              "ref": {
+                                "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kontragenty/redaktirovanie-kontragenta/razdel-lica.md",
+                                "storageId": "GitTree@new-catalog"
+                              },
+                              "icon": null,
+                              "title": "Раздел “Лица”",
+                              "type": "article",
+                              "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kontragenty/redaktirovanie-kontragenta/razdel-lica",
+                              "external": null,
+                              "query": {},
+                              "isCurrentLink": false,
+                              "alwaysShow": null
+                            }
+                          ],
+                          "existContent": true,
+                          "isExpanded": false,
+                          "filter": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kontragenty/udalenie-kontragenta.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Удаление контрагента",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kontragenty/udalenie-kontragenta",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        }
+                      ],
+                      "existContent": true,
+                      "isExpanded": false,
+                      "filter": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kategorii-i-tipy-zadach/_index.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Категории и типы задач",
+                      "type": "category",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kategorii-i-tipy-zadach",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "items": [
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kategorii-i-tipy-zadach/dobavlenie-kategorii-zadach.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Добавление категории задач",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kategorii-i-tipy-zadach/dobavlenie-kategorii-zadach",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kategorii-i-tipy-zadach/nastroyki-dlya-kategoriy-zadach.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Настройки для категорий задач",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kategorii-i-tipy-zadach/nastroyki-dlya-kategoriy-zadach",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kategorii-i-tipy-zadach/udalenie-kategorii-zadach.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Удаление категории задач",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kategorii-i-tipy-zadach/udalenie-kategorii-zadach",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        }
+                      ],
+                      "existContent": true,
+                      "isExpanded": false,
+                      "filter": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/polzovateli-kompanii/_index.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Пользователи компании",
+                      "type": "category",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/polzovateli-kompanii",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "items": [
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/polzovateli-kompanii/dobavlenie-polzovatelya.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Добавление пользователя",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/polzovateli-kompanii/dobavlenie-polzovatelya",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/polzovateli-kompanii/prosmotr-redaktirovanie-polzovatelya.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Просмотр/редактирование пользователя",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/polzovateli-kompanii/prosmotr-redaktirovanie-polzovatelya",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        }
+                      ],
+                      "existContent": true,
+                      "isExpanded": false,
+                      "filter": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/roli-i-dostupy.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Роли и доступы",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/roli-i-dostupy",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/lyudi-i-tekhnika/_index.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Люди и техника",
+                      "type": "category",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/lyudi-i-tekhnika",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "items": [
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/lyudi-i-tekhnika/spectekhnika.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Спецтехника",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/lyudi-i-tekhnika/spectekhnika",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/lyudi-i-tekhnika/voditeli/_index.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Водители",
+                          "type": "category",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/lyudi-i-tekhnika/voditeli",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "items": [],
+                          "existContent": true,
+                          "isExpanded": false,
+                          "filter": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/lyudi-i-tekhnika/rabochie.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Рабочие",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/lyudi-i-tekhnika/rabochie",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        }
+                      ],
+                      "existContent": true,
+                      "isExpanded": false,
+                      "filter": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/uvedomleniya/_index.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Уведомления",
+                      "type": "category",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/uvedomleniya",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "items": [
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/uvedomleniya/nastroyka-uvedomleniy/_index.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Настройка уведомлений  ",
+                          "type": "category",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/uvedomleniya/nastroyka-uvedomleniy",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "items": [
+                            {
+                              "ref": {
+                                "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/uvedomleniya/nastroyka-uvedomleniy/tipy-uvedomleniy/_index.md",
+                                "storageId": "GitTree@new-catalog"
+                              },
+                              "icon": null,
+                              "title": "Типы уведомлений",
+                              "type": "category",
+                              "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/uvedomleniya/nastroyka-uvedomleniy/tipy-uvedomleniy",
+                              "external": null,
+                              "query": {},
+                              "isCurrentLink": false,
+                              "items": [],
+                              "existContent": true,
+                              "isExpanded": false,
+                              "filter": null
+                            },
+                            {
+                              "ref": {
+                                "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/uvedomleniya/nastroyka-uvedomleniy/prosmotr-sistemnykh-uvedomleniy.md",
+                                "storageId": "GitTree@new-catalog"
+                              },
+                              "icon": null,
+                              "title": "Просмотр системных уведомлений",
+                              "type": "article",
+                              "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/uvedomleniya/nastroyka-uvedomleniy/prosmotr-sistemnykh-uvedomleniy",
+                              "external": null,
+                              "query": {},
+                              "isCurrentLink": false,
+                              "alwaysShow": null
+                            },
+                            {
+                              "ref": {
+                                "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/uvedomleniya/nastroyka-uvedomleniy/videoinstrukciya.md",
+                                "storageId": "GitTree@new-catalog"
+                              },
+                              "icon": null,
+                              "title": "Видеоинструкция ",
+                              "type": "article",
+                              "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/uvedomleniya/nastroyka-uvedomleniy/videoinstrukciya",
+                              "external": null,
+                              "query": {},
+                              "isCurrentLink": false,
+                              "alwaysShow": null
+                            }
+                          ],
+                          "existContent": true,
+                          "isExpanded": false,
+                          "filter": null
+                        }
+                      ],
+                      "existContent": true,
+                      "isExpanded": false,
+                      "filter": null
+                    }
+                  ],
+                  "existContent": true,
+                  "isExpanded": false,
+                  "filter": null
+                },
+                {
+                  "ref": {
+                    "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/_index.md",
+                    "storageId": "GitTree@new-catalog"
+                  },
+                  "icon": null,
+                  "title": "Документы",
+                  "type": "category",
+                  "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty",
+                  "external": null,
+                  "query": {},
+                  "isCurrentLink": false,
+                  "items": [
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/_index.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Реестры КС  ",
+                      "type": "category",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "items": [
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/reestry-x-2.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Реестры КС-2",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/reestry-x-2",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/filtry.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Фильтры",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/filtry",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-2/_index.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "КС-2",
+                          "type": "category",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-2",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "items": [
+                            {
+                              "ref": {
+                                "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-2/sozdanie-x-2.md",
+                                "storageId": "GitTree@new-catalog"
+                              },
+                              "icon": null,
+                              "title": "Создание КС-2",
+                              "type": "article",
+                              "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-2/sozdanie-x-2",
+                              "external": null,
+                              "query": {},
+                              "isCurrentLink": false,
+                              "alwaysShow": null
+                            },
+                            {
+                              "ref": {
+                                "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-2/redaktirovanie-x-2.md",
+                                "storageId": "GitTree@new-catalog"
+                              },
+                              "icon": null,
+                              "title": "Редактирование КС-2",
+                              "type": "article",
+                              "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-2/redaktirovanie-x-2",
+                              "external": null,
+                              "query": {},
+                              "isCurrentLink": false,
+                              "alwaysShow": null
+                            },
+                            {
+                              "ref": {
+                                "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-2/udalenie-x-2.md",
+                                "storageId": "GitTree@new-catalog"
+                              },
+                              "icon": null,
+                              "title": "Удаление КС-2",
+                              "type": "article",
+                              "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-2/udalenie-x-2",
+                              "external": null,
+                              "query": {},
+                              "isCurrentLink": false,
+                              "alwaysShow": null
+                            }
+                          ],
+                          "existContent": true,
+                          "isExpanded": false,
+                          "filter": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/reestry-x-3.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Реестры КС-3",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/reestry-x-3",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/filtry-2.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "Фильтры",
+                          "type": "article",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/filtry-2",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "alwaysShow": null
+                        },
+                        {
+                          "ref": {
+                            "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-3/_index.md",
+                            "storageId": "GitTree@new-catalog"
+                          },
+                          "icon": null,
+                          "title": "КС-3",
+                          "type": "category",
+                          "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-3",
+                          "external": null,
+                          "query": {},
+                          "isCurrentLink": false,
+                          "items": [
+                            {
+                              "ref": {
+                                "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-3/sozdanie-x-3.md",
+                                "storageId": "GitTree@new-catalog"
+                              },
+                              "icon": null,
+                              "title": "Создание КС-3",
+                              "type": "article",
+                              "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-3/sozdanie-x-3",
+                              "external": null,
+                              "query": {},
+                              "isCurrentLink": false,
+                              "alwaysShow": null
+                            },
+                            {
+                              "ref": {
+                                "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-3/redaktirovanie-x-3.md",
+                                "storageId": "GitTree@new-catalog"
+                              },
+                              "icon": null,
+                              "title": "Редактирование КС-3",
+                              "type": "article",
+                              "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-3/redaktirovanie-x-3",
+                              "external": null,
+                              "query": {},
+                              "isCurrentLink": false,
+                              "alwaysShow": null
+                            },
+                            {
+                              "ref": {
+                                "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-3/udalenie-x-3.md",
+                                "storageId": "GitTree@new-catalog"
+                              },
+                              "icon": null,
+                              "title": "Удаление КС-3",
+                              "type": "article",
+                              "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-3/udalenie-x-3",
+                              "external": null,
+                              "query": {},
+                              "isCurrentLink": false,
+                              "alwaysShow": null
+                            },
+                            {
+                              "ref": {
+                                "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-3/vygruzka-x-3-v-exel.md",
+                                "storageId": "GitTree@new-catalog"
+                              },
+                              "icon": null,
+                              "title": "Выгрузка КС-3 в эксель",
+                              "type": "article",
+                              "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-3/vygruzka-x-3-v-exel",
+                              "external": null,
+                              "query": {},
+                              "isCurrentLink": false,
+                              "alwaysShow": null
+                            }
+                          ],
+                          "existContent": true,
+                          "isExpanded": false,
+                          "filter": null
+                        }
+                      ],
+                      "existContent": true,
+                      "isExpanded": false,
+                      "filter": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestr-id.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Реестр ИД ",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestr-id",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestr-dokumentov.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Реестр документов",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestr-dokumentov",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    }
+                  ],
+                  "existContent": true,
+                  "isExpanded": false,
+                  "filter": null
+                },
+                {
+                  "ref": {
+                    "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/_index.md",
+                    "storageId": "GitTree@new-catalog"
+                  },
+                  "icon": null,
+                  "title": "Отчеты",
+                  "type": "category",
+                  "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety",
+                  "external": null,
+                  "query": {},
+                  "isCurrentLink": false,
+                  "items": [
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/ispolnenie-zadach.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Исполнение задач",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/ispolnenie-zadach",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/grafiki-proizvodstva-rabot.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Графики производства работ",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/grafiki-proizvodstva-rabot",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/obschiy-zhurnal-rabot.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Общий журнал работ",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/obschiy-zhurnal-rabot",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/mesyachno-sutochnyy-grafik.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Месячно - суточный график",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/mesyachno-sutochnyy-grafik",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/forma-x-6a.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Форма КС-6а",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/forma-x-6a",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/tabel-po-personalu/_index.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Табель по персоналу ",
+                      "type": "category",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/tabel-po-personalu",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "items": [],
+                      "existContent": true,
+                      "isExpanded": false,
+                      "filter": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/tabel-po-tekhnike.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Табель по технике ",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/tabel-po-tekhnike",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    },
+                    {
+                      "ref": {
+                        "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/vedomost-rabot-vne-rascheta.md",
+                        "storageId": "GitTree@new-catalog"
+                      },
+                      "icon": null,
+                      "title": "Ведомость работ “Вне-расчета”",
+                      "type": "article",
+                      "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/vedomost-rabot-vne-rascheta",
+                      "external": null,
+                      "query": {},
+                      "isCurrentLink": false,
+                      "alwaysShow": null
+                    }
+                  ],
+                  "existContent": true,
+                  "isExpanded": false,
+                  "filter": null
+                },
+                {
+                  "ref": {
+                    "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/sklad/_index.md",
+                    "storageId": "GitTree@new-catalog"
+                  },
+                  "icon": null,
+                  "title": "Склад",
+                  "type": "category",
+                  "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/sklad",
+                  "external": null,
+                  "query": {},
+                  "isCurrentLink": false,
+                  "items": [],
+                  "existContent": true,
+                  "isExpanded": false,
+                  "filter": null
+                },
+                {
+                  "ref": {
+                    "path": "new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dobavlenie-ikonki-prilozheniya-na-glavnyy-ekran-t.md",
+                    "storageId": "GitTree@new-catalog"
+                  },
+                  "icon": null,
+                  "title": "Добавление иконки приложения на главный экран телефона",
+                  "type": "article",
+                  "pathname": "/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dobavlenie-ikonki-prilozheniya-na-glavnyy-ekran-t",
+                  "external": null,
+                  "query": {},
+                  "isCurrentLink": false,
+                  "alwaysShow": null
+                }
+              ],
+              "existContent": true,
+              "isExpanded": true,
+              "filter": null
+            }
+          ]
+        },
+        "openGraphData": {
+          "title": "Сменный отчет",
+          "description": "Добавление сменного отчета\n\nЗаполнение сменного отчета выполняется в интерфейсе задачи типа «Производство»\nна вкладке «Отчет сменный», доступной в бло..."
+        },
+        "context": {
+          "language": {
+            "content": null,
+            "ui": "en"
+          },
+          "theme": null,
+          "pdfTemplates": [],
+          "wordTemplates": [],
+          "domain": "https://docs.stroykai.com",
+          "isLogged": false,
+          "isArticle": true,
+          "isGesUnauthorized": false,
+          "workspace": {
+            "workspaces": [
+              {
+                "path": "/app/data",
+                "name": "Gramax",
+                "icon": "layers",
+                "groups": null,
+                "sections": null,
+                "enterprise": {
+                  "gesUrl": null,
+                  "lastUpdateDate": null,
+                  "refreshInterval": null
+                },
+                "services": {
+                  "gitProxy": {
+                    "url": "https://develop.gram.ax/git-proxy"
+                  },
+                  "auth": {
+                    "url": "https://gram.ax/auth"
+                  },
+                  "diagramRenderer": {
+                    "url": null
+                  },
+                  "review": {
+                    "url": null
+                  },
+                  "cloud": {
+                    "url": null
+                  }
+                }
+              }
+            ],
+            "current": "/app/data",
+            "defaultPath": ""
+          },
+          "conf": {
+            "isReadOnly": true,
+            "version": "2026.1.27-docportal.71",
+            "isRelease": true,
+            "basePath": "",
+            "buildVersion": "2026.1.27-next.71",
+            "isProduction": true,
+            "bugsnagApiKey": "1550c4ca80e2b777db84dae73c9e3132",
+            "metrics": {
+              "yandex": {
+                "metricCounter": null
+              },
+              "matomo": {
+                "matomoSiteId": null,
+                "matomoUrl": null,
+                "matomoContainerUrl": null
+              }
+            },
+            "authServiceUrl": "https://gram.ax/auth",
+            "cloudServiceUrl": null,
+            "diagramsServiceUrl": null,
+            "enterprise": {
+              "gesUrl": "",
+              "isCloud": false,
+              "refreshInterval": 600000
+            },
+            "logo": {
+              "imageUrl": "",
+              "linkUrl": "/",
+              "linkTitle": ""
+            },
+            "search": {
+              "elastic": {
+                "enabled": false,
+                "apiUrl": "",
+                "instanceName": "",
+                "username": "",
+                "password": ""
+              }
+            },
+            "ai": {
+              "enabled": false
+            },
+            "forceUiLangSync": false
+          },
+          "userInfo": null,
+          "permissions": "{\"global\":{\"permissions\":\"\",\"type\":\"plain\"},\"workspace\":{\"type\":\"strict\",\"permissions\":{}},\"catalog\":{\"type\":\"strict\",\"permissions\":{}}}",
+          "features": []
+        }
+      },
+      "__N_SSP": true
+    },
+    "page": "/[[...path]]",
+    "query": {
+      "path": [
+        "new-catalog",
+        "poshagovaya-instrukciya-dlya-sistemy-stroykai",
+        "zadachi",
+        "tip-zadachi-proizvodstvo",
+        "smennyy-otchet"
+      ]
+    },
+    "buildId": "MUZO9Vh9qQp8JXHKR5Bb8",
+    "isFallback": false,
+    "isExperimentalCompile": false,
+    "gssp": true,
+    "scriptLoader": []
+  }
+}

@@ -1,0 +1,195 @@
+СПРАВКА СТРОЙКAI: ПРОВЕРКА И РАСШИРЕНИЕ БАЗЫ КИТА
+Дата: 25.11.2026
+
+Обойдены 116 страниц навигации официальной справки. Все скачаны без ошибок.
+90 страниц содержат текст, 26 — пустые разделы или страницы без самостоятельной инструкции.
+Загружены 57 материалов: 46 статей и 11 частично отобранных текстов. До расширения было 11.
+33 страницы оставлены на дополнительную проверку. Это не утверждение, что все они ошибочны.
+Подключён 281 оригинальный скриншот. Изображения связаны с предшествующим текстом статьи.
+Проверены наличие файлов и принадлежность источникам. Полная визуальная сверка всех скриншотов не выполнена.
+Тексты и подписи не должны считаться проверкой фактического поведения текущей версии ERP.
+
+ПРОВЕРКА ПРОТОТИПА
+18 автоматических тестов пройдены. Восемь контрольных вопросов нашли ожидаемые статьи.
+Ответы проверены на приглашении сотрудника, договорах, удалении КС-3, статусе заказ-наряда, отчёте по задачам, Telegram-уведомлениях, выгрузке КС-3 и автоматическом создании задач Обеспечение.
+Эта небольшая проверка не является измерением качества на всех вопросах пользователей.
+При неподтверждённом изображении бот убирает иллюстрации и повторно проверяет текст, источники и шаги.
+Подтверждённая сотрудником запись сохраняется отдельно. История диалогов не изменялась.
+
+ЧАСТИЧНО ЗАГРУЖЕННЫЕ СТРАНИЦЫ
+Вход в систему
+В исходнике отсутствует адрес страницы входа. Адрес не восстановлен предположением.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/instrukciya-po-vkhodu-v-sistemu-i-vosstanovleniyu/vkhod-v-sistemu
+
+Карточка задачи (просмотр/редактирование)
+Оставлены структура карточки и однозначно описанные поля. Оборванное описание группы задач исключено.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/kartochka-zadachi-prosmotr-redaktirovanie
+
+Сменный табель
+Оставлены условия доступности и поиск. В описании поля «Убытие» ошибочно повторено «прибытие», дальнейшая инструкция требует проверки.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/smennyy-tabel
+
+Сменный отчет
+Сохранены доступность, ограничения количеств, сохранение, редактирование и удаление. Поле «Идентификатор» имеет два разных объяснения, шаги выбора и ручного добавления ресурсов исключены.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/smennyy-otchet
+
+Редактирование/работа с задачей
+Оставлены правила редактирования и доступа к полям. Действия с неназванными кнопками исключены.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-ispolnitelnaya/redaktirovanie-rabota-s-zadachey
+
+Добавление проекта
+Исключена сомнительная расшифровка РнС. Остальная инструкция сохранена.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/dobavlenie-proekta
+
+Договоры
+Убрана ссылка на отсутствующее перечисление статей.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dogovory
+
+Спецификация
+Убрана пустая ссылка. Сохранены назначение и переход к спецификациям.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya
+
+Редактирование КС-3
+Исключено указание на неназванную кнопку отмены.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-3/redaktirovanie-x-3
+
+Выгрузка КС-3 в эксель
+Исключено начальное указание «нажмите на выделенный элемент», требующее визуальной проверки.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-3/vygruzka-x-3-v-exel
+
+Форма КС-6а
+Оставлены переход к отчёту и фильтры. Формулы и структура табличной части в эту загрузку не включены.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/forma-x-6a
+
+СТРАНИЦЫ, ОСТАВЛЕННЫЕ НА ПРОВЕРКУ
+Общие сведения
+Период «на эту неделю» описан как следующая календарная неделя.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/obschie-svedeniya
+
+Схема статусов
+Таблица переходов требует сохранения связей роль — тип задачи — статус.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/kartochka-zadachi-prosmotr-redaktirovanie/skhema-statusov
+
+Участники задачи
+В разделе наблюдателей удаляемый участник назван аудитором.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/uchastniki-zadachi
+
+Заполнение заказ наряда
+Названия кнопок создания ресурсов повреждены. Нужна сверка изображений.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/zapolnenie-zakaz-naryada
+
+Общая информация
+Нужна сверка условий перехода между этапами со схемой статусов.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/obschaya-informaciya
+
+Категория «Кадры»
+Повреждено название кнопки создания сотрудника. Нужна сверка изображения.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/redaktirovanie-rabota-s-zadachey-tip-obespecheni/kategoriya-kadry
+
+Категория “Снабжение”
+Нужно сверить подписи полей стоимости и терминологию количества.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/redaktirovanie-rabota-s-zadachey-tip-obespecheni/kategoriya-snabzhenie
+
+Категория “Спецтехника”
+Повреждены названия кнопок создания водителя и госномера.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/redaktirovanie-rabota-s-zadachey-tip-obespecheni/kategoriya-spectekhnika
+
+Тип задачи «Исполнительная»
+Нужна сверка терминов «высший порядок», приоритет и очередность.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-ispolnitelnaya
+
+Добавление задачи
+Нужна проверка границ периода проверки.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-ispolnitelnaya/dobavlenie-zadachi
+
+Тип задачи «Приемка материала»
+Нужно дополнительно проверить длинную инструкцию приёмки и права доступа.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-priemka-materiala
+
+Тип задачи «Приемка перемещения»
+Нужно дополнительно проверить связь с процедурой складского перемещения.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-priemka-peremescheniya
+
+Добавление спецификации
+Таблица импорта Excel требует отдельного сохранения структуры.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/dobavlenie-specifikacii
+
+Работа со спецификацией
+Многие действия описаны только как нажатие на выделенный элемент.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/prosmotr-redaktirovanie-dannykh-samoy-specifikaci
+
+Расчет спецификации
+Нужна проверка структуры результата и условий оценки длительности расчёта.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/prosmotr-redaktirovanie-dannykh-samoy-specifikaci/raschet-specifikacii
+
+Назначение цен
+Некорректные формулы с процентами, число вкладок расходится с перечнем.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/prosmotr-redaktirovanie-dannykh-samoy-specifikaci/naznachenie-cen
+
+Настройки для категорий задач
+Нужна сверка зависимостей настроек типов задач.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kategorii-i-tipy-zadach/nastroyki-dlya-kategoriy-zadach
+
+Просмотр/редактирование пользователя
+В блоке приказов упоминается доверенность.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/polzovateli-kompanii/prosmotr-redaktirovanie-polzovatelya
+
+Роли и доступы
+Роли и права описаны главным образом скриншотами без названий элементов.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/roli-i-dostupy
+
+Спецтехника
+Не названы элементы управления, требуется просмотр скриншотов.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/lyudi-i-tekhnika/spectekhnika
+
+Водители
+Не названы элементы управления, требуется просмотр скриншотов.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/lyudi-i-tekhnika/voditeli
+
+Рабочие
+Не названы элементы управления, требуется просмотр скриншотов.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/lyudi-i-tekhnika/rabochie
+
+Типы уведомлений
+Названия уведомлений о расчёте по ГЭСН и внутренней базе перепутаны с шаблонами.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/uvedomleniya/nastroyka-uvedomleniy/tipy-uvedomleniy
+
+Фильтры
+В описании фильтров есть неназванные поля.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/filtry
+
+Создание КС-2
+Нужно сверить поля создания КС-2 по изображениям.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-2/sozdanie-x-2
+
+Редактирование КС-2
+Редактирование данных и позиций смешано с выгрузкой, нужны отдельные процедуры.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-2/redaktirovanie-x-2
+
+Удаление КС-2
+Требуется проверить элементы подтверждения и отмены.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-2/udalenie-x-2
+
+Фильтры
+В описании фильтров есть неназванные поля.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/filtry-2
+
+Общий журнал работ
+Длинный отчёт требует отдельной содержательной проверки.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/obschiy-zhurnal-rabot
+
+Табель по персоналу
+Табель персонала требует отдельной содержательной проверки.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/tabel-po-personalu
+
+Табель по технике
+Табель техники требует отдельной содержательной проверки.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/tabel-po-tekhnike
+
+Склад
+Склад: длинная инструкция, требуется отдельная проверка операций.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/sklad
+
+Добавление иконки приложения на главный экран телефона
+Отсутствует URL приложения и не указан браузер, хотя порядок зависит от него.
+https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dobavlenie-ikonki-prilozheniya-na-glavnyy-ekran-t

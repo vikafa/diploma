@@ -1,0 +1,814 @@
+[
+  {
+    "index": 0,
+    "title": "Пошаговая инструкция для системы СтройкAI",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 1,
+    "title": "Инструкция по входу в систему и восстановлению пароля",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/instrukciya-po-vkhodu-v-sistemu-i-vosstanovleniyu",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 2,
+    "title": "Вход в систему",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/instrukciya-po-vkhodu-v-sistemu-i-vosstanovleniyu/vkhod-v-sistemu",
+    "status": "partial",
+    "note": "В исходнике отсутствует адрес страницы входа. Адрес не восстановлен предположением."
+  },
+  {
+    "index": 3,
+    "title": "Восстановление пароля",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/instrukciya-po-vkhodu-v-sistemu-i-vosstanovleniyu/vosstanovlenie-parolya",
+    "status": "approved",
+    "note": "Текст содержит самостоятельную инструкцию. Проверено по извлечённому тексту официальной страницы."
+  },
+  {
+    "index": 4,
+    "title": "Задачи",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 5,
+    "title": "Общие сведения",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/obschie-svedeniya",
+    "status": "needs_review",
+    "note": "Период «на эту неделю» описан как следующая календарная неделя."
+  },
+  {
+    "index": 6,
+    "title": "Фильтры",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/filtry",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 7,
+    "title": "Фильтр по статусу задачи",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/filtry/filtr-po-statusu-zadachi",
+    "status": "approved",
+    "note": "Текст содержит самостоятельную инструкцию. Проверено по извлечённому тексту официальной страницы."
+  },
+  {
+    "index": 8,
+    "title": "Панель фильтров",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/filtry/panel-filtrov",
+    "status": "approved",
+    "note": "Проверен текст официальной страницы. Описание действий самодостаточно без скриншотов."
+  },
+  {
+    "index": 9,
+    "title": "Поисковая строка",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/filtry/poiskovaya-stroka",
+    "status": "approved",
+    "note": "Текст содержит самостоятельную инструкцию. Проверено по извлечённому тексту официальной страницы."
+  },
+  {
+    "index": 10,
+    "title": "Кнопка “Фильтр”",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/filtry/knopka-filtr",
+    "status": "approved",
+    "note": "Проверен текст официальной страницы. Описание действий самодостаточно без скриншотов."
+  },
+  {
+    "index": 11,
+    "title": "Добавление задачи",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/dobavlenie-zadachi",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 12,
+    "title": "Обычное окно создания",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/dobavlenie-zadachi/obychnoe-okno-sozdaniya",
+    "status": "approved",
+    "note": "Проверен текст официальной страницы. Описание действий самодостаточно без скриншотов."
+  },
+  {
+    "index": 13,
+    "title": "Расширенная форма «Добавить задачу»",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/dobavlenie-zadachi/rasshirennaya-forma-dobavit-zadachu-2",
+    "status": "approved",
+    "note": "Проверен текст официальной страницы. Описание действий самодостаточно без скриншотов."
+  },
+  {
+    "index": 14,
+    "title": "Регулярная задача",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/dobavlenie-zadachi/regulyarnaya-zadacha",
+    "status": "approved",
+    "note": "Проверен текст официальной страницы. Описание действий самодостаточно без скриншотов."
+  },
+  {
+    "index": 15,
+    "title": "Видеоинструкция",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/dobavlenie-zadachi/videoinstrukciya",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 16,
+    "title": "Карточка задачи (просмотр/редактирование)",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/kartochka-zadachi-prosmotr-redaktirovanie",
+    "status": "partial",
+    "note": "Оставлены структура карточки и однозначно описанные поля. Оборванное описание группы задач исключено."
+  },
+  {
+    "index": 17,
+    "title": "Схема статусов",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/kartochka-zadachi-prosmotr-redaktirovanie/skhema-statusov",
+    "status": "needs_review",
+    "note": "Таблица переходов требует сохранения связей роль — тип задачи — статус."
+  },
+  {
+    "index": 18,
+    "title": "Удаление задачи",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/udalenie-zadachi",
+    "status": "approved",
+    "note": "Проверен текст официальной страницы. Описание действий самодостаточно без скриншотов."
+  },
+  {
+    "index": 19,
+    "title": "Участники задачи",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/uchastniki-zadachi",
+    "status": "needs_review",
+    "note": "В разделе наблюдателей удаляемый участник назван аудитором."
+  },
+  {
+    "index": 20,
+    "title": "Тип задачи “Производство”",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 21,
+    "title": "Добавление задачи",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/dobavlenie-zadachi",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 22,
+    "title": "Заполнение заказ наряда",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/zapolnenie-zakaz-naryada",
+    "status": "needs_review",
+    "note": "Названия кнопок создания ресурсов повреждены. Нужна сверка изображений."
+  },
+  {
+    "index": 23,
+    "title": "Начало работы по заказ-наряду",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/nachalo-raboty-po-zakaz-naryadu",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 24,
+    "title": "Редактирование заказ-наряда",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/redaktirovanie-zadachi-zakaz-naryada",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 25,
+    "title": "Сменный табель",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/smennyy-tabel",
+    "status": "partial",
+    "note": "Оставлены условия доступности и поиск. В описании поля «Убытие» ошибочно повторено «прибытие», дальнейшая инструкция требует проверки."
+  },
+  {
+    "index": 26,
+    "title": "Сменный отчет",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/smennyy-otchet",
+    "status": "partial",
+    "note": "Сохранены доступность, ограничения количеств, сохранение, редактирование и удаление. Поле «Идентификатор» имеет два разных объяснения, шаги выбора и ручного добавления ресурсов исключены."
+  },
+  {
+    "index": 27,
+    "title": "Видеоинструкция",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-proizvodstvo/videoinstrukciya",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 28,
+    "title": "Тип задачи “Обеспечение”",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 29,
+    "title": "Общая информация",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/obschaya-informaciya",
+    "status": "needs_review",
+    "note": "Нужна сверка условий перехода между этапами со схемой статусов."
+  },
+  {
+    "index": 30,
+    "title": "Добавление задачи",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/dobavlenie-zadachi",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 31,
+    "title": "Редактирование/работа с задачей тип “Обеспечение”",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/redaktirovanie-rabota-s-zadachey-tip-obespecheni",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 32,
+    "title": "Категория «Кадры»",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/redaktirovanie-rabota-s-zadachey-tip-obespecheni/kategoriya-kadry",
+    "status": "needs_review",
+    "note": "Повреждено название кнопки создания сотрудника. Нужна сверка изображения."
+  },
+  {
+    "index": 33,
+    "title": "Категория “Снабжение”",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/redaktirovanie-rabota-s-zadachey-tip-obespecheni/kategoriya-snabzhenie",
+    "status": "needs_review",
+    "note": "Нужно сверить подписи полей стоимости и терминологию количества."
+  },
+  {
+    "index": 34,
+    "title": "Категория “Спецтехника”",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-obespechenie/redaktirovanie-rabota-s-zadachey-tip-obespecheni/kategoriya-spectekhnika",
+    "status": "needs_review",
+    "note": "Повреждены названия кнопок создания водителя и госномера."
+  },
+  {
+    "index": 35,
+    "title": "Тип задачи «Исполнительная»",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-ispolnitelnaya",
+    "status": "needs_review",
+    "note": "Нужна сверка терминов «высший порядок», приоритет и очередность."
+  },
+  {
+    "index": 36,
+    "title": "Добавление задачи",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-ispolnitelnaya/dobavlenie-zadachi",
+    "status": "needs_review",
+    "note": "Нужна проверка границ периода проверки."
+  },
+  {
+    "index": 37,
+    "title": "Редактирование/работа с задачей",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-ispolnitelnaya/redaktirovanie-rabota-s-zadachey",
+    "status": "partial",
+    "note": "Оставлены правила редактирования и доступа к полям. Действия с неназванными кнопками исключены."
+  },
+  {
+    "index": 38,
+    "title": "Тип задачи «Приемка материала»",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-priemka-materiala",
+    "status": "needs_review",
+    "note": "Нужно дополнительно проверить длинную инструкцию приёмки и права доступа."
+  },
+  {
+    "index": 39,
+    "title": "Тип задачи «Приемка перемещения»",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/zadachi/tip-zadachi-priemka-peremescheniya",
+    "status": "needs_review",
+    "note": "Нужно дополнительно проверить связь с процедурой складского перемещения."
+  },
+  {
+    "index": 40,
+    "title": "Проекты",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 41,
+    "title": "Добавление проекта",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/dobavlenie-proekta",
+    "status": "partial",
+    "note": "Исключена сомнительная расшифровка РнС. Остальная инструкция сохранена."
+  },
+  {
+    "index": 42,
+    "title": "Основные элементы раздела",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/osnovnye-elementy-razdela",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 43,
+    "title": "Управление отображением",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/upravlenie-otobrazheniem",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 44,
+    "title": "Карточки проектов",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/kartochki-proektov",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 45,
+    "title": "Редактирование проекта",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/redaktirovanie-proekta",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 46,
+    "title": "Удаление проекта",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/udalenie-proekta",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 47,
+    "title": "Видеоинструкция",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/proekty/videoinstrukciya",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 48,
+    "title": "Договоры",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dogovory",
+    "status": "partial",
+    "note": "Убрана ссылка на отсутствующее перечисление статей."
+  },
+  {
+    "index": 49,
+    "title": "Добавление договора",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dogovory/dobavlenie-dogovora",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 50,
+    "title": "Основные элементы раздела",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dogovory/osnovnye-elementy-razdela",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 51,
+    "title": "Дополнительное соглашение",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dogovory/dopolnitelnoe-soglashenie",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 52,
+    "title": "Редактирование договора",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dogovory/redaktirovanie-dogovora",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 53,
+    "title": "Удаление договора",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dogovory/udalenie-dogovora",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 54,
+    "title": "Спецификация",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya",
+    "status": "partial",
+    "note": "Убрана пустая ссылка. Сохранены назначение и переход к спецификациям."
+  },
+  {
+    "index": 55,
+    "title": "Добавление спецификации",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/dobavlenie-specifikacii",
+    "status": "needs_review",
+    "note": "Таблица импорта Excel требует отдельного сохранения структуры."
+  },
+  {
+    "index": 56,
+    "title": "Редактирование основных данных спецификации",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/redaktirovanie-osnovnykh-dannykh-specifikacii",
+    "status": "approved",
+    "note": "Текст содержит самостоятельную инструкцию. Проверено по извлечённому тексту официальной страницы."
+  },
+  {
+    "index": 57,
+    "title": "Перенос спецификации",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/perenos-specifikacii",
+    "status": "approved",
+    "note": "Текст содержит самостоятельную инструкцию. Проверено по извлечённому тексту официальной страницы."
+  },
+  {
+    "index": 58,
+    "title": "Удаление спецификации",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/udalenie-specifikacii",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 59,
+    "title": "Работа со спецификацией",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/prosmotr-redaktirovanie-dannykh-samoy-specifikaci",
+    "status": "needs_review",
+    "note": "Многие действия описаны только как нажатие на выделенный элемент."
+  },
+  {
+    "index": 60,
+    "title": "Расчет спецификации",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/prosmotr-redaktirovanie-dannykh-samoy-specifikaci/raschet-specifikacii",
+    "status": "needs_review",
+    "note": "Нужна проверка структуры результата и условий оценки длительности расчёта."
+  },
+  {
+    "index": 61,
+    "title": "Управление данными спецификации",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/prosmotr-redaktirovanie-dannykh-samoy-specifikaci/upravlenie-dannymi-specifikacii",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 62,
+    "title": "Назначение цен",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/specifikaciya/prosmotr-redaktirovanie-dannykh-samoy-specifikaci/naznachenie-cen",
+    "status": "needs_review",
+    "note": "Некорректные формулы с процентами, число вкладок расходится с перечнем."
+  },
+  {
+    "index": 63,
+    "title": "Настройки",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 64,
+    "title": "Контрагенты",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kontragenty",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 65,
+    "title": "Добавление контрагента",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kontragenty/dobavlenie-kontragenta",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 66,
+    "title": "Редактирование контрагента",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kontragenty/redaktirovanie-kontragenta",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 67,
+    "title": "Раздел “Информация”",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kontragenty/redaktirovanie-kontragenta/razdel-informaciya",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 68,
+    "title": "Раздел “Банковские счета”",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kontragenty/redaktirovanie-kontragenta/razdel-bankovskie-scheta",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 69,
+    "title": "Раздел “Лица”",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kontragenty/redaktirovanie-kontragenta/razdel-lica",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 70,
+    "title": "Удаление контрагента",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kontragenty/udalenie-kontragenta",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 71,
+    "title": "Категории и типы задач",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kategorii-i-tipy-zadach",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 72,
+    "title": "Добавление категории задач",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kategorii-i-tipy-zadach/dobavlenie-kategorii-zadach",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 73,
+    "title": "Настройки для категорий задач",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kategorii-i-tipy-zadach/nastroyki-dlya-kategoriy-zadach",
+    "status": "needs_review",
+    "note": "Нужна сверка зависимостей настроек типов задач."
+  },
+  {
+    "index": 74,
+    "title": "Удаление категории задач",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/kategorii-i-tipy-zadach/udalenie-kategorii-zadach",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 75,
+    "title": "Пользователи компании",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/polzovateli-kompanii",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 76,
+    "title": "Добавление пользователя",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/polzovateli-kompanii/dobavlenie-polzovatelya",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 77,
+    "title": "Просмотр/редактирование пользователя",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/polzovateli-kompanii/prosmotr-redaktirovanie-polzovatelya",
+    "status": "needs_review",
+    "note": "В блоке приказов упоминается доверенность."
+  },
+  {
+    "index": 78,
+    "title": "Роли и доступы",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/roli-i-dostupy",
+    "status": "needs_review",
+    "note": "Роли и права описаны главным образом скриншотами без названий элементов."
+  },
+  {
+    "index": 79,
+    "title": "Люди и техника",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/lyudi-i-tekhnika",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 80,
+    "title": "Спецтехника",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/lyudi-i-tekhnika/spectekhnika",
+    "status": "needs_review",
+    "note": "Не названы элементы управления, требуется просмотр скриншотов."
+  },
+  {
+    "index": 81,
+    "title": "Водители",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/lyudi-i-tekhnika/voditeli",
+    "status": "needs_review",
+    "note": "Не названы элементы управления, требуется просмотр скриншотов."
+  },
+  {
+    "index": 82,
+    "title": "Рабочие",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/lyudi-i-tekhnika/rabochie",
+    "status": "needs_review",
+    "note": "Не названы элементы управления, требуется просмотр скриншотов."
+  },
+  {
+    "index": 83,
+    "title": "Уведомления",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/uvedomleniya",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 84,
+    "title": "Настройка уведомлений",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/uvedomleniya/nastroyka-uvedomleniy",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов. Условия авторизации перенесены перед включением уведомлений, результат привязки описан как следствие действий."
+  },
+  {
+    "index": 85,
+    "title": "Типы уведомлений",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/uvedomleniya/nastroyka-uvedomleniy/tipy-uvedomleniy",
+    "status": "needs_review",
+    "note": "Названия уведомлений о расчёте по ГЭСН и внутренней базе перепутаны с шаблонами."
+  },
+  {
+    "index": 86,
+    "title": "Просмотр системных уведомлений",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/uvedomleniya/nastroyka-uvedomleniy/prosmotr-sistemnykh-uvedomleniy",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 87,
+    "title": "Видеоинструкция",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/nastroyki/uvedomleniya/nastroyka-uvedomleniy/videoinstrukciya",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 88,
+    "title": "Документы",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 89,
+    "title": "Реестры КС",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 90,
+    "title": "Реестры КС-2",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/reestry-x-2",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 91,
+    "title": "Фильтры",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/filtry",
+    "status": "needs_review",
+    "note": "В описании фильтров есть неназванные поля."
+  },
+  {
+    "index": 92,
+    "title": "КС-2",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-2",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 93,
+    "title": "Создание КС-2",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-2/sozdanie-x-2",
+    "status": "needs_review",
+    "note": "Нужно сверить поля создания КС-2 по изображениям."
+  },
+  {
+    "index": 94,
+    "title": "Редактирование КС-2",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-2/redaktirovanie-x-2",
+    "status": "needs_review",
+    "note": "Редактирование данных и позиций смешано с выгрузкой, нужны отдельные процедуры."
+  },
+  {
+    "index": 95,
+    "title": "Удаление КС-2",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-2/udalenie-x-2",
+    "status": "needs_review",
+    "note": "Требуется проверить элементы подтверждения и отмены."
+  },
+  {
+    "index": 96,
+    "title": "Реестры КС-3",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/reestry-x-3",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 97,
+    "title": "Фильтры",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/filtry-2",
+    "status": "needs_review",
+    "note": "В описании фильтров есть неназванные поля."
+  },
+  {
+    "index": 98,
+    "title": "КС-3",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-3",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 99,
+    "title": "Создание КС-3",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-3/sozdanie-x-3",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 100,
+    "title": "Редактирование КС-3",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-3/redaktirovanie-x-3",
+    "status": "partial",
+    "note": "Исключено указание на неназванную кнопку отмены."
+  },
+  {
+    "index": 101,
+    "title": "Удаление КС-3",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-3/udalenie-x-3",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 102,
+    "title": "Выгрузка КС-3 в эксель",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestry-x/x-3/vygruzka-x-3-v-exel",
+    "status": "partial",
+    "note": "Исключено начальное указание «нажмите на выделенный элемент», требующее визуальной проверки."
+  },
+  {
+    "index": 103,
+    "title": "Реестр ИД",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestr-id",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 104,
+    "title": "Реестр документов",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dokumenty/reestr-dokumentov",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 105,
+    "title": "Отчеты",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 106,
+    "title": "Исполнение задач",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/ispolnenie-zadach",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 107,
+    "title": "Графики производства работ",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/grafiki-proizvodstva-rabot",
+    "status": "empty",
+    "note": "Нет самостоятельного текста."
+  },
+  {
+    "index": 108,
+    "title": "Общий журнал работ",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/obschiy-zhurnal-rabot",
+    "status": "needs_review",
+    "note": "Длинный отчёт требует отдельной содержательной проверки."
+  },
+  {
+    "index": 109,
+    "title": "Месячно - суточный график",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/mesyachno-sutochnyy-grafik",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 110,
+    "title": "Форма КС-6а",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/forma-x-6a",
+    "status": "partial",
+    "note": "Оставлены переход к отчёту и фильтры. Формулы и структура табличной части в эту загрузку не включены."
+  },
+  {
+    "index": 111,
+    "title": "Табель по персоналу",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/tabel-po-personalu",
+    "status": "needs_review",
+    "note": "Табель персонала требует отдельной содержательной проверки."
+  },
+  {
+    "index": 112,
+    "title": "Табель по технике",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/tabel-po-tekhnike",
+    "status": "needs_review",
+    "note": "Табель техники требует отдельной содержательной проверки."
+  },
+  {
+    "index": 113,
+    "title": "Ведомость работ “Вне-расчета”",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/otchety/vedomost-rabot-vne-rascheta",
+    "status": "approved",
+    "note": "Проверен текст официальной статьи. Снимки экрана перенесены с привязкой к предшествующему тексту, без интерпретации неназванных элементов."
+  },
+  {
+    "index": 114,
+    "title": "Склад",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/sklad",
+    "status": "needs_review",
+    "note": "Склад: длинная инструкция, требуется отдельная проверка операций."
+  },
+  {
+    "index": 115,
+    "title": "Добавление иконки приложения на главный экран телефона",
+    "url": "https://docs.stroykai.com/new-catalog/poshagovaya-instrukciya-dlya-sistemy-stroykai/dobavlenie-ikonki-prilozheniya-na-glavnyy-ekran-t",
+    "status": "needs_review",
+    "note": "Отсутствует URL приложения и не указан браузер, хотя порядок зависит от него."
+  }
+]
